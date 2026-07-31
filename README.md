@@ -87,18 +87,18 @@ Apple M4 Pro (14 cores, 48 GB), Go 1.26.5, collector and load generator sharing 
 | flagged | 948 | 948 | 100.0000% |
 | boring | 170,151 | 8,509 | 5.0009% (p = 0.05) |
 
-Traces kept 10.27%, wire-byte reduction 89.70%. Identical 100% must-keep retention in all four scenarios (804,604 traces total).
+Traces kept 10.27%, wire-byte reduction 89.70%. Identical 100% must-keep retention in all four scenarios (800,604 traces total).
 
 ### Throughput and ingest latency
 
 | scenario | rate | spans | batch p50 | batch p99 | 429s | notes |
 |---|---:|---:|---:|---:|---:|---|
 | sustained | 3,000 tr/s × 60s | 695,647 | 7.4 ms | 13.8 ms | 0 | 5% redelivery injected |
-| burst | 2k → 12k → 2k tr/s | 679,255 | 9.8 ms | 15.6 ms | 0 | burst absorbed, no shedding |
+| burst | 2k → 12k → 2k tr/s | 679,255 | 10.6 ms | 20.9 ms | 0 | burst absorbed, no shedding |
 | pressure | 12k tr/s, undersized | 877,024 | 7.5 ms | 16.5 ms | 12 | all retried, 0 give-ups |
 | capacity | unthrottled | 733,088 | 14.3 ms | 58.1 ms | 0 | **45,644 tr/s ≈ 167k spans/s** |
 
-Latencies are client-observed per 50-trace (capacity: 100-trace) batch, generator and collector on one machine. Every scenario ends with exact spend reconciliation and a clean leak scan.
+Latencies are client-observed per 50-trace (capacity: 100-trace) batch, generator and collector on one machine. The burst row reports the worst phase of its three (the 2k tr/s warm-up: p50 10.6 / p99 20.9 ms; the 12k tr/s peak itself ran p50 9.8 / p99 15.6 ms — per-phase numbers are in `client-stats.json`). Every scenario ends with exact spend reconciliation and a clean leak scan.
 
 ### Storage cost
 

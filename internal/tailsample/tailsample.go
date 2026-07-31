@@ -291,6 +291,10 @@ func (b *Buffer) Add(now time.Time, s *Span) {
 	tb.spans = append(tb.spans, s)
 	tb.wireBytes += s.WireBytes
 	b.bytes += int64(s.WireBytes)
+	// Overflow deliberately ignored: it needs a single trace costing more
+	// than ~$9.2M in picodollars, and the failure mode is a saturated (still
+	// high) cost that keeps the trace in the high-cost class anyway. The
+	// billing path in internal/accounting does NOT ignore it.
 	tb.cost, _ = money.Add(tb.cost, s.CostPico)
 	tb.class |= spanClass(s)
 	if s.ForceKeep {
