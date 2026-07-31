@@ -1,0 +1,353 @@
+{
+  "by_tenant": {
+    "tenant-000": {
+      "spans": 45691,
+      "input_tokens": 20517320,
+      "output_tokens": 22089387,
+      "cost_picodollars": 117086346930000,
+      "cost_usd": "$117.08634693"
+    },
+    "tenant-001": {
+      "spans": 44977,
+      "input_tokens": 20195503,
+      "output_tokens": 21252827,
+      "cost_picodollars": 115861330160000,
+      "cost_usd": "$115.86133016"
+    },
+    "tenant-002": {
+      "spans": 44910,
+      "input_tokens": 20187488,
+      "output_tokens": 22061862,
+      "cost_picodollars": 115947551390000,
+      "cost_usd": "$115.94755139"
+    },
+    "tenant-003": {
+      "spans": 44827,
+      "input_tokens": 20191312,
+      "output_tokens": 23018721,
+      "cost_picodollars": 117495157090000,
+      "cost_usd": "$117.49515709"
+    },
+    "tenant-004": {
+      "spans": 45690,
+      "input_tokens": 20531597,
+      "output_tokens": 20946335,
+      "cost_picodollars": 115791985650000,
+      "cost_usd": "$115.79198565"
+    },
+    "tenant-005": {
+      "spans": 45577,
+      "input_tokens": 20441270,
+      "output_tokens": 20899399,
+      "cost_picodollars": 115550005980000,
+      "cost_usd": "$115.55000598"
+    },
+    "tenant-006": {
+      "spans": 45153,
+      "input_tokens": 20304968,
+      "output_tokens": 22324636,
+      "cost_picodollars": 117013495860000,
+      "cost_usd": "$117.01349586"
+    },
+    "tenant-007": {
+      "spans": 45480,
+      "input_tokens": 20478408,
+      "output_tokens": 21847956,
+      "cost_picodollars": 115734158120000,
+      "cost_usd": "$115.73415812"
+    }
+  },
+  "cells": [
+    {
+      "tenant": "tenant-000",
+      "model": "claude-sonnet-4",
+      "spans": 11437,
+      "input_tokens": 5109321,
+      "output_tokens": 2865948,
+      "cost_picodollars": 58317183000000,
+      "cost_usd": "$58.317183"
+    },
+    {
+      "tenant": "tenant-000",
+      "model": "gpt-4.1",
+      "spans": 11325,
+      "input_tokens": 5093908,
+      "output_tokens": 3242405,
+      "cost_picodollars": 36127056000000,
+      "cost_usd": "$36.127056"
+    },
+    {
+      "tenant": "tenant-000",
+      "model": "gpt-4.1-mini",
+      "spans": 11335,
+      "input_tokens": 5087409,
+      "output_tokens": 6047389,
+      "cost_picodollars": 11710786000000,
+      "cost_usd": "$11.710786"
+    },
+    {
+      "tenant": "tenant-000",
+      "model": "llama-3.3-70b",
+      "spans": 11594,
+      "input_tokens": 5226682,
+      "output_tokens": 9933645,
+      "cost_picodollars": 10931321930000,
+      "cost_usd": "$10.93132193"
+    },
+    {
+      "tenant": "tenant-001",
+      "model": "claude-sonnet-4",
+      "spans": 11282,
+      "input_tokens": 5043736,
+      "output_tokens": 2881079,
+      "cost_picodollars": 58347393000000,
+      "cost_usd": "$58.347393"
+    },
+    {
+      "tenant": "tenant-001",
+      "model": "gpt-4.1",
+      "spans": 11269,
+      "input_tokens": 5072410,
+      "output_tokens": 3204144,
+      "cost_picodollars": 35777972000000,
+      "cost_usd": "$35.777972"
+    },
+    {
+      "tenant": "tenant-001",
+      "model": "gpt-4.1-mini",
+      "spans": 11251,
+      "input_tokens": 5058208,
+      "output_tokens": 5886169,
+      "cost_picodollars": 11441153600000,
+      "cost_usd": "$11.4411536"
+    },
+    {
+      "tenant": "tenant-001",
+      "model": "llama-3.3-70b",
+      "spans": 11175,
+      "input_tokens": 5021149,
+      "output_tokens": 9281435,
+      "cost_picodollars": 10294811560000,
+      "cost_usd": "$10.29481156"
+    },
+    {
+      "tenant": "tenant-002",
+      "model": "claude-sonnet-4",
+      "spans": 11308,
+      "input_tokens": 5082821,
+      "output_tokens": 2901737,
+      "cost_picodollars": 58774518000000,
+      "cost_usd": "$58.774518"
+    },
+    {
+      "tenant": "tenant-002",
+      "model": "gpt-4.1",
+      "spans": 11230,
+      "input_tokens": 5081987,
+      "output_tokens": 3068056,
+      "cost_picodollars": 34708422000000,
+      "cost_usd": "$34.708422"
+    },
+    {
+      "tenant": "tenant-002",
+      "model": "gpt-4.1-mini",
+      "spans": 11290,
+      "input_tokens": 5079222,
+      "output_tokens": 5930306,
+      "cost_picodollars": 11520178400000,
+      "cost_usd": "$11.5201784"
+    },
+    {
+      "tenant": "tenant-002",
+      "model": "llama-3.3-70b",
+      "spans": 11082,
+      "input_tokens": 4943458,
+      "output_tokens": 10161763,
+      "cost_picodollars": 10944432990000,
+      "cost_usd": "$10.94443299"
+    },
+    {
+      "tenant": "tenant-003",
+      "model": "claude-sonnet-4",
+      "spans": 11228,
+      "input_tokens": 5065301,
+      "output_tokens": 2863345,
+      "cost_picodollars": 58146078000000,
+      "cost_usd": "$58.146078"
+    },
+    {
+      "tenant": "tenant-003",
+      "model": "gpt-4.1",
+      "spans": 11065,
+      "input_tokens": 4982479,
+      "output_tokens": 3219286,
+      "cost_picodollars": 35719246000000,
+      "cost_usd": "$35.719246"
+    },
+    {
+      "tenant": "tenant-003",
+      "model": "gpt-4.1-mini",
+      "spans": 11303,
+      "input_tokens": 5068989,
+      "output_tokens": 6455242,
+      "cost_picodollars": 12355982800000,
+      "cost_usd": "$12.3559828"
+    },
+    {
+      "tenant": "tenant-003",
+      "model": "llama-3.3-70b",
+      "spans": 11231,
+      "input_tokens": 5074543,
+      "output_tokens": 10480848,
+      "cost_picodollars": 11273850290000,
+      "cost_usd": "$11.27385029"
+    },
+    {
+      "tenant": "tenant-004",
+      "model": "claude-sonnet-4",
+      "spans": 11287,
+      "input_tokens": 5057436,
+      "output_tokens": 2839719,
+      "cost_picodollars": 57768093000000,
+      "cost_usd": "$57.768093"
+    },
+    {
+      "tenant": "tenant-004",
+      "model": "gpt-4.1",
+      "spans": 11507,
+      "input_tokens": 5207012,
+      "output_tokens": 3252634,
+      "cost_picodollars": 36435096000000,
+      "cost_usd": "$36.435096"
+    },
+    {
+      "tenant": "tenant-004",
+      "model": "gpt-4.1-mini",
+      "spans": 11589,
+      "input_tokens": 5202175,
+      "output_tokens": 5907341,
+      "cost_picodollars": 11532615600000,
+      "cost_usd": "$11.5326156"
+    },
+    {
+      "tenant": "tenant-004",
+      "model": "llama-3.3-70b",
+      "spans": 11307,
+      "input_tokens": 5064974,
+      "output_tokens": 8946641,
+      "cost_picodollars": 10056181050000,
+      "cost_usd": "$10.05618105"
+    },
+    {
+      "tenant": "tenant-005",
+      "model": "claude-sonnet-4",
+      "spans": 11423,
+      "input_tokens": 5093755,
+      "output_tokens": 2884705,
+      "cost_picodollars": 58551840000000,
+      "cost_usd": "$58.55184"
+    },
+    {
+      "tenant": "tenant-005",
+      "model": "gpt-4.1",
+      "spans": 11426,
+      "input_tokens": 5140248,
+      "output_tokens": 3184415,
+      "cost_picodollars": 35755816000000,
+      "cost_usd": "$35.755816"
+    },
+    {
+      "tenant": "tenant-005",
+      "model": "gpt-4.1-mini",
+      "spans": 11432,
+      "input_tokens": 5108737,
+      "output_tokens": 5524447,
+      "cost_picodollars": 10882610000000,
+      "cost_usd": "$10.88261"
+    },
+    {
+      "tenant": "tenant-005",
+      "model": "llama-3.3-70b",
+      "spans": 11296,
+      "input_tokens": 5098530,
+      "output_tokens": 9305832,
+      "cost_picodollars": 10359739980000,
+      "cost_usd": "$10.35973998"
+    },
+    {
+      "tenant": "tenant-006",
+      "model": "claude-sonnet-4",
+      "spans": 11257,
+      "input_tokens": 5059630,
+      "output_tokens": 2856749,
+      "cost_picodollars": 58030125000000,
+      "cost_usd": "$58.030125"
+    },
+    {
+      "tenant": "tenant-006",
+      "model": "gpt-4.1",
+      "spans": 11156,
+      "input_tokens": 5034454,
+      "output_tokens": 3266312,
+      "cost_picodollars": 36199404000000,
+      "cost_usd": "$36.199404"
+    },
+    {
+      "tenant": "tenant-006",
+      "model": "gpt-4.1-mini",
+      "spans": 11290,
+      "input_tokens": 5081652,
+      "output_tokens": 6081253,
+      "cost_picodollars": 11762665600000,
+      "cost_usd": "$11.7626656"
+    },
+    {
+      "tenant": "tenant-006",
+      "model": "llama-3.3-70b",
+      "spans": 11450,
+      "input_tokens": 5129232,
+      "output_tokens": 10120322,
+      "cost_picodollars": 11021301260000,
+      "cost_usd": "$11.02130126"
+    },
+    {
+      "tenant": "tenant-007",
+      "model": "claude-sonnet-4",
+      "spans": 11402,
+      "input_tokens": 5123320,
+      "output_tokens": 2873069,
+      "cost_picodollars": 58465995000000,
+      "cost_usd": "$58.465995"
+    },
+    {
+      "tenant": "tenant-007",
+      "model": "gpt-4.1",
+      "spans": 11241,
+      "input_tokens": 5055774,
+      "output_tokens": 3109316,
+      "cost_picodollars": 34986076000000,
+      "cost_usd": "$34.986076"
+    },
+    {
+      "tenant": "tenant-007",
+      "model": "gpt-4.1-mini",
+      "spans": 11585,
+      "input_tokens": 5226011,
+      "output_tokens": 5758806,
+      "cost_picodollars": 11304494000000,
+      "cost_usd": "$11.304494"
+    },
+    {
+      "tenant": "tenant-007",
+      "model": "llama-3.3-70b",
+      "spans": 11252,
+      "input_tokens": 5073303,
+      "output_tokens": 10106765,
+      "cost_picodollars": 10977593120000,
+      "cost_usd": "$10.97759312"
+    }
+  ],
+  "duplicate_spans": 15323,
+  "unpriced_spans": 0,
+  "genai_spans_accounted": 362305
+}

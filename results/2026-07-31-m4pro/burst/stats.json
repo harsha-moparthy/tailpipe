@@ -1,0 +1,146 @@
+{
+  "sampler": {
+    "buffered_traces": 0,
+    "buffered_bytes": 0,
+    "decided_traces": 181100,
+    "kept_traces": 18521,
+    "salvaged_traces": 0,
+    "early_decisions": 0,
+    "late_spans_appended": 0,
+    "late_spans_dropped": 0,
+    "duplicate_spans_in_buffer": 0
+  },
+  "storage": {
+    "segments": 1,
+    "sealed_gzip_bytes": 0,
+    "active_raw_bytes": 56946151,
+    "stored_raw_bytes_total": 56946151,
+    "eligible_wire_bytes_total": 886746449,
+    "by_tenant": {
+      "tenant-000": {
+        "eligible_bytes": 111878375,
+        "eligible_spans": 83803,
+        "stored_bytes": 12057593,
+        "stored_spans": 8893,
+        "stored_traces": 2423
+      },
+      "tenant-001": {
+        "eligible_bytes": 109934206,
+        "eligible_spans": 82347,
+        "stored_bytes": 11502318,
+        "stored_spans": 8447,
+        "stored_traces": 2297
+      },
+      "tenant-002": {
+        "eligible_bytes": 110098515,
+        "eligible_spans": 82547,
+        "stored_bytes": 6795684,
+        "stored_spans": 8221,
+        "stored_traces": 2253
+      },
+      "tenant-003": {
+        "eligible_bytes": 109840081,
+        "eligible_spans": 81993,
+        "stored_bytes": 7034251,
+        "stored_spans": 8440,
+        "stored_traces": 2306
+      },
+      "tenant-004": {
+        "eligible_bytes": 111736168,
+        "eligible_spans": 83559,
+        "stored_bytes": 5179651,
+        "stored_spans": 8495,
+        "stored_traces": 2327
+      },
+      "tenant-005": {
+        "eligible_bytes": 111547480,
+        "eligible_spans": 83444,
+        "stored_bytes": 5164409,
+        "stored_spans": 8475,
+        "stored_traces": 2308
+      },
+      "tenant-006": {
+        "eligible_bytes": 110427877,
+        "eligible_spans": 82819,
+        "stored_bytes": 4727618,
+        "stored_spans": 8689,
+        "stored_traces": 2353
+      },
+      "tenant-007": {
+        "eligible_bytes": 111283747,
+        "eligible_spans": 83420,
+        "stored_bytes": 4484627,
+        "stored_spans": 8275,
+        "stored_traces": 2254
+      }
+    }
+  },
+  "payload_audit": {
+    "tenant-000": {
+      "raw": {
+        "payloads": 9632,
+        "bytes_in": 7421437,
+        "bytes_out": 7421437
+      }
+    },
+    "tenant-001": {
+      "raw": {
+        "payloads": 9220,
+        "bytes_in": 7085443,
+        "bytes_out": 7085443
+      }
+    },
+    "tenant-002": {
+      "truncate": {
+        "payloads": 8936,
+        "bytes_in": 6953155,
+        "bytes_out": 2502564
+      }
+    },
+    "tenant-003": {
+      "truncate": {
+        "payloads": 9298,
+        "bytes_in": 7184263,
+        "bytes_out": 2603872
+      }
+    },
+    "tenant-004": {
+      "hash": {
+        "payloads": 9268,
+        "bytes_in": 7148566,
+        "bytes_out": 734621
+      }
+    },
+    "tenant-005": {
+      "hash": {
+        "payloads": 9254,
+        "bytes_in": 7131728,
+        "bytes_out": 733492
+      }
+    },
+    "tenant-006": {
+      "drop": {
+        "payloads": 9544,
+        "bytes_in": 7369357,
+        "bytes_out": 174350
+      }
+    },
+    "tenant-007": {
+      "drop": {
+        "payloads": 8980,
+        "bytes_in": 6930546,
+        "bytes_out": 164024
+      }
+    }
+  },
+  "ingest": {
+    "duplicate_spans": 15323,
+    "ingest_queue_depth": 0,
+    "malformed_spans": 0,
+    "rejected_429": 0,
+    "requests": 3706,
+    "sampler_queue_depth": 0,
+    "spans": 679255,
+    "store_queue_depth": 0
+  }
+}

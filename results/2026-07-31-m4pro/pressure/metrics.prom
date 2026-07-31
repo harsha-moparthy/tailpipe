@@ -1,0 +1,44 @@
+# TYPE tailpipe_buffered_traces gauge
+tailpipe_buffered_traces 0
+# TYPE tailpipe_decided_traces_total counter
+tailpipe_decided_traces_total 239350
+# TYPE tailpipe_duplicate_spans_total counter
+tailpipe_duplicate_spans_total 0
+# TYPE tailpipe_ingest_malformed_spans_total counter
+tailpipe_ingest_malformed_spans_total 0
+# TYPE tailpipe_ingest_queue_depth gauge
+tailpipe_ingest_queue_depth 0
+# TYPE tailpipe_ingest_rejected_429_total counter
+tailpipe_ingest_rejected_429_total 12
+# TYPE tailpipe_ingest_requests_total counter
+tailpipe_ingest_requests_total 4799
+# TYPE tailpipe_ingest_seconds histogram
+tailpipe_ingest_seconds_bucket{le="0.0001"} 0
+tailpipe_ingest_seconds_bucket{le="0.00025"} 0
+tailpipe_ingest_seconds_bucket{le="0.0005"} 0
+tailpipe_ingest_seconds_bucket{le="0.001"} 0
+tailpipe_ingest_seconds_bucket{le="0.0025"} 0
+tailpipe_ingest_seconds_bucket{le="0.005"} 2257
+tailpipe_ingest_seconds_bucket{le="0.01"} 4619
+tailpipe_ingest_seconds_bucket{le="0.025"} 4787
+tailpipe_ingest_seconds_bucket{le="0.05"} 4787
+tailpipe_ingest_seconds_bucket{le="0.1"} 4787
+tailpipe_ingest_seconds_bucket{le="0.25"} 4787
+tailpipe_ingest_seconds_bucket{le="0.5"} 4787
+tailpipe_ingest_seconds_bucket{le="1"} 4787
+tailpipe_ingest_seconds_bucket{le="2.5"} 4787
+tailpipe_ingest_seconds_bucket{le="+Inf"} 4787
+tailpipe_ingest_seconds_sum 26.392506362
+tailpipe_ingest_seconds_count 4787
+# TYPE tailpipe_ingest_spans_total counter
+tailpipe_ingest_spans_total 877024
+# TYPE tailpipe_kept_traces_total counter
+tailpipe_kept_traces_total 24324
+# TYPE tailpipe_salvaged_traces_total counter
+tailpipe_salvaged_traces_total 0
+# TYPE tailpipe_sampler_queue_depth gauge
+tailpipe_sampler_queue_depth 32
+# TYPE tailpipe_store_queue_depth gauge
+tailpipe_store_queue_depth 48
+# TYPE tailpipe_stored_bytes_total counter
+tailpipe_stored_bytes_total 74027327

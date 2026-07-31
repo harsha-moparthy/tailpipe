@@ -1,0 +1,21 @@
+{
+  "phases": [
+    {
+      "name": "phase-0",
+      "target_traces_per_sec": 3000,
+      "duration_sec": 60.015380625,
+      "traces_sent": 180150,
+      "batches_sent": 3603,
+      "retries": 0,
+      "responses_429": 0,
+      "attempt_p50_ms": 7.411542,
+      "attempt_p95_ms": 11.46825,
+      "attempt_p99_ms": 13.794583,
+      "attempt_max_ms": 21.129,
+      "achieved_traces_per_sec": 3001.730525140696
+    }
+  ],
+  "duplicate_batches_sent": 191,
+  "duplicate_spans_sent": 35043,
+  "give_ups": 0
+}

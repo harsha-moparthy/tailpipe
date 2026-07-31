@@ -1,0 +1,49 @@
+{
+  "phases": [
+    {
+      "name": "phase-0",
+      "target_traces_per_sec": 2000,
+      "duration_sec": 15.012018167,
+      "traces_sent": 30300,
+      "batches_sent": 606,
+      "retries": 0,
+      "responses_429": 0,
+      "attempt_p50_ms": 10.606583,
+      "attempt_p95_ms": 18.117708,
+      "attempt_p99_ms": 20.868875,
+      "attempt_max_ms": 22.857792,
+      "achieved_traces_per_sec": 2018.3828491898998
+    },
+    {
+      "name": "phase-1",
+      "target_traces_per_sec": 12000,
+      "duration_sec": 10.014216625,
+      "traces_sent": 120500,
+      "batches_sent": 2410,
+      "retries": 0,
+      "responses_429": 0,
+      "attempt_p50_ms": 9.817667,
+      "attempt_p95_ms": 13.305041,
+      "attempt_p99_ms": 15.647125,
+      "attempt_max_ms": 19.747417,
+      "achieved_traces_per_sec": 12032.893286847588
+    },
+    {
+      "name": "phase-2",
+      "target_traces_per_sec": 2000,
+      "duration_sec": 15.011705917,
+      "traces_sent": 30300,
+      "batches_sent": 606,
+      "retries": 0,
+      "responses_429": 0,
+      "attempt_p50_ms": 8.797333,
+      "attempt_p95_ms": 12.11525,
+      "attempt_p99_ms": 13.184666,
+      "attempt_max_ms": 15.048125,
+      "achieved_traces_per_sec": 2018.4248324293894
+    }
+  ],
+  "duplicate_batches_sent": 84,
+  "duplicate_spans_sent": 15323,
+  "give_ups": 0
+}
