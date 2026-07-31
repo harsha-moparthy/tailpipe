@@ -1,0 +1,19 @@
+# Compiled binaries, anchored to the repo root: bare names would also match
+# the cmd/ SOURCE directories.
+/bin/
+
+# Go build/test artifacts
+*.test
+*.out
+coverage.*
+
+# Live run state (segments, decision logs, selfcheck scratch). Never
+# committed — per-process state.
+/run/
+
+# Transient benchmark output. results/ itself is NOT ignored: the numbers in
+# the README are reproduced from committed run artifacts. Only ad-hoc run-*
+# directories the Makefile creates are excluded.
+/results/run-*/
+
+.DS_Store
