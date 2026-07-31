@@ -1,0 +1,42 @@
+{
+  "listen": "127.0.0.1:4318",
+  "storage_dir": "run/store",
+  "decision_log": "run/decisions.jsonl",
+  "ingest": {
+    "queue_batches": 256,
+    "sampler_queue_spans": 65536,
+    "store_queue": 4096,
+    "workers": 6,
+    "store_workers": 2,
+    "max_body_bytes": 33554432
+  },
+  "sampling": {
+    "decision_wait_ms": 1500,
+    "keep_probability": 0.05,
+    "cost_threshold_usd": "0.05",
+    "slow_threshold_ms": 5000,
+    "max_buffered_traces": 300000,
+    "max_buffered_mb": 2048
+  },
+  "payload": {
+    "default": { "mode": "drop" },
+    "tenants": {
+      "tenant-000": { "mode": "raw" },
+      "tenant-001": { "mode": "raw" },
+      "tenant-002": { "mode": "truncate", "truncate_bytes": 256 },
+      "tenant-003": { "mode": "truncate", "truncate_bytes": 256 },
+      "tenant-004": { "mode": "hash" },
+      "tenant-005": { "mode": "hash" },
+      "tenant-006": { "mode": "drop" },
+      "tenant-007": { "mode": "drop" }
+    }
+  },
+  "pricing": {
+    "gpt-4.1-mini": { "input_per_mtok": "0.40", "output_per_mtok": "1.60" },
+    "gpt-4.1": { "input_per_mtok": "2.00", "output_per_mtok": "8.00" },
+    "claude-sonnet-4": { "input_per_mtok": "3.00", "output_per_mtok": "15.00" },
+    "llama-3.3-70b": { "input_per_mtok": "0.59", "output_per_mtok": "0.79" }
+  },
+  "accounting": { "dedupe_rotation_sec": 300 },
+  "storage": { "seal_at_mb": 64 }
+}
