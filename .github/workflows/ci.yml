@@ -1,0 +1,45 @@
+name: ci
+
+# Everything runs offline with no credentials. The self-check reproduces the
+# project's three claims — 100% must-keep retention, exact spend
+# reconciliation, zero payload leaks — on every push, so they are gated, not
+# just committed numbers a reader has to trust.
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version: '1.26'
+          check-latest: true
+          # Zero dependencies: no go.sum, nothing to cache. Leaving the cache
+          # on logs a spurious warning for a file that correctly does not
+          # exist.
+          cache: false
+
+      - name: format
+        run: |
+          test -z "$(gofmt -l .)" || { echo "gofmt: these files need formatting:"; gofmt -l .; exit 1; }
+
+      - name: vet
+        run: go vet ./...
+
+      - name: build
+        run: go build ./...
+
+      # Not optional: the ledger, payload audit and storage stats are hit by
+      # every in-flight request at once. A data race here surfaces in
+      # production as a billing discrepancy, not a crash.
+      - name: test (race)
+        run: go test ./... -race -count=1
+
+      # End-to-end gate: real OTLP traffic with redelivery injection through
+      # the collector; retention, reconciliation and leak scan must all pass.
+      - name: end-to-end self-check
+        run: make selfcheck
